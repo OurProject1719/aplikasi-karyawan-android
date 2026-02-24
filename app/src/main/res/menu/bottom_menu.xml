@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/botnav_home"
+        android:icon="@drawable/botnav_home_48_purple"
+        android:title="Home"
+        app:showAsAction="always"/>
+
+
+    <item
+        android:id="@+id/botnav_profile"
+        android:icon="@drawable/botnav_person_48_purple"
+        android:title="Profile"
+        app:showAsAction="always"/>
+
+    <!-- EMPTY CENTER SLOT -->
+    <item
+        android:id="@+id/nav_empty"
+        android:title=""
+        android:enabled="false"
+        android:icon="@null"/>
+
+    <item
+        android:id="@+id/botnav_approval"
+        android:icon="@drawable/botnav_task_48_purple"
+        android:title="Profile"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/botnav_myteam"
+        android:icon="@drawable/botnav_team_48_purple"
+        android:title="Profile"
+        app:showAsAction="always"/>
+
+</menu>
